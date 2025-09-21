@@ -27,8 +27,7 @@
 ---
 
 ## 🌐 Connect with Me
-- [LinkedIn](https://www.linkedin.com/in/hamed-hosny)  
-- hamedhosny07@gimal.com  
-
+- [LinkedIn](https://www.linkedin.com/in/hamed-hosny-49165720a)  
+- 📧 Email: hamedhosny07@gmail.com  
 ---
 ✨ Always striving to transform numbers into meaningful stories.
